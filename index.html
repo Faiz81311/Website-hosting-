@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -6,116 +6,213 @@
     <title>23rd March CSP Batch</title>
 
     <style>
-        body {
+        * {
             margin: 0;
             padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
             font-family: Arial, sans-serif;
-            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            background: linear-gradient(135deg, #0f172a, #1e293b, #0f172a);
             color: white;
+            min-height: 100vh;
         }
 
-        .container {
+        header {
             text-align: center;
-            padding: 40px 20px;
+            padding: 40px 20px 20px;
         }
 
-        h1 {
-            font-size: 42px;
-            margin-bottom: 40px;
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: #38bdf8;
+            text-shadow: 0 0 15px rgba(56, 189, 248, 0.6);
         }
 
-        .names-box {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        header p {
+            color: #cbd5e1;
+            font-size: 1.1rem;
+        }
+
+        .tabs {
+            display: flex;
+            justify-content: center;
             gap: 15px;
-            max-width: 1000px;
-            margin: auto;
+            margin: 30px 0;
+            flex-wrap: wrap;
         }
 
-        .names-box p {
-            background: rgba(255, 255, 255, 0.15);
-            padding: 12px;
-            border-radius: 10px;
-            font-size: 18px;
-            transition: transform 0.2s ease;
+        .tab-btn {
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.2);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: 0.3s;
         }
 
-        .names-box p:hover {
+        .tab-btn:hover,
+        .tab-btn.active {
+            background: #38bdf8;
+            color: black;
             transform: scale(1.05);
-            background: rgba(255, 255, 255, 0.25);
+        }
+
+        .content {
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 20px;
+            border-radius: 18px;
+            transition: 0.3s ease;
+            backdrop-filter: blur(8px);
+            cursor: pointer;
+        }
+
+        .card:hover {
+            transform: translateY(-8px) scale(1.03);
+            background: rgba(56, 189, 248, 0.15);
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .role {
+            font-size: 0.95rem;
+            color: #e2e8f0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #94a3b8;
+            margin-top: 40px;
+        }
+
+        .badge {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 6px 12px;
+            border-radius: 999px;
+            background: rgba(56, 189, 248, 0.2);
+            color: #7dd3fc;
+            font-size: 0.85rem;
         }
     </style>
 </head>
-
 <body>
 
-    <div class="container">
-        <h1>Welcome to 23rd March CSP Batch</h1>
+<header>
+    <h1>Welcome to 23rd March CSP Batch</h1>
+    <p>Cyber Security Professional Batch Portal</p>
+</header>
 
-        <div class="names-box">
-            <p>Ganesh</p>
-            <p>Adithya</p>
-            <p>Yadav</p>
-            <p>Sumeet</p>
-            <p>Prathush</p>
-            <p>Sudhansu</p>
-            <p>Aneena</p>
-            <p>Anshi</p>
-            <p>Gayathri</p>
-            <p>Hardik</p>
-            <p>Mithila</p>
-            <p>Nidhish</p>
-            <p>Vikas</p>
-            <p>Akhil</p>
-            <p>Ameya</p>
-            <p>Anjiali</p>
-            <p>Anshita</p>
-            <p>Arjun</p>
-            <p>Ashinsh</p>
-            <p>Bharath</p>
-            <p>Debdwaipayan</p>
-            <p>Deepanshi</p>
-            <p>Dharshika</p>
-            <p>Eshwar</p>
-            <p>Hariohm</p>
-            <p>Harsh</p>
-            <p>Kamalakannan</p>
-            <p>Karuna</p>
-            <p>Kaushal</p>
-            <p>Kiran</p>
-            <p>Krish</p>
-            <p>Kshitij</p>
-            <p>Lokesh</p>
-            <p>Mahi</p>
-            <p>Manoj</p>
-            <p>Martha</p>
-            <p>Mithun</p>
-            <p>Mudrika</p>
-            <p>Muskan</p>
-            <p>Faiz</p>
-            <p>Neelesh</p>
-            <p>Pankhuri</p>
-            <p>Parneetha</p>
-            <p>Pranav</p>
-            <p>Prathmesh</p>
-            <p>Pratiksha</p>
-            <p>Ragul</p>
-            <p>Sahil</p>
-            <p>Sai</p>
-            <p>Sakshi</p>
-            <p>Shree</p>
-            <p>Siriki</p>
-            <p>Sirisanjana</p>
-            <p>Soulsai</p>
-            <p>Aswin</p>
-            <p>Shashank</p>
-            <p>Sumit</p>
-            <p>Surya</p>
-            <p>Tushar</p>
-            <p>Vivek</p>
-            <p>Yamini</p>
+<div class="tabs">
+    <button class="tab-btn active" onclick="showTab('students')">Students</button>
+    <button class="tab-btn" onclick="showTab('teams')">Domains</button>
+    <button class="tab-btn" onclick="showTab('about')">About</button>
+</div>
+
+<div class="content">
+
+    <div id="students" class="tab-content active">
+        <div class="grid">
+
+            <div class="card"><h3>Ganesh</h3><p class="role">Role: SOC Analyst</p><span class="badge">Blue Team</span></div>
+            <div class="card"><h3>Adithya</h3><p class="role">Role: Penetration Tester</p><span class="badge">Red Team</span></div>
+            <div class="card"><h3>Yadav</h3><p class="role">Role: Malware Analyst</p><span class="badge">Reverse Engineering</span></div>
+            <div class="card"><h3>Sumeet</h3><p class="role">Role: Cloud Security Engineer</p><span class="badge">Cloud Security</span></div>
+            <div class="card"><h3>Prathush</h3><p class="role">Role: Incident Responder</p><span class="badge">DFIR</span></div>
+            <div class="card"><h3>Sudhansu</h3><p class="role">Role: Threat Hunter</p><span class="badge">Threat Intel</span></div>
+            <div class="card"><h3>Aneena</h3><p class="role">Role: IAM Specialist</p><span class="badge">Identity Security</span></div>
+            <div class="card"><h3>Anshi</h3><p class="role">Role: Application Security Engineer</p><span class="badge">AppSec</span></div>
+            <div class="card"><h3>Gayathri</h3><p class="role">Role: Digital Forensics Analyst</p><span class="badge">Forensics</span></div>
+            <div class="card"><h3>Hardik</h3><p class="role">Role: Ethical Hacker</p><span class="badge">Offensive Security</span></div>
+            <div class="card"><h3>Mithila</h3><p class="role">Role: SIEM Engineer</p><span class="badge">Monitoring</span></div>
+            <div class="card"><h3>Nidhish</h3><p class="role">Role: Network Security Engineer</p><span class="badge">Networking</span></div>
+            <div class="card"><h3>Vikas</h3><p class="role">Role: Vulnerability Analyst</p><span class="badge">VAPT</span></div>
+            <div class="card"><h3>Akhil</h3><p class="role">Role: Security Automation Engineer</p><span class="badge">SOAR</span></div>
+            <div class="card"><h3>Ameya</h3><p class="role">Role: Firewall Administrator</p><span class="badge">Infrastructure</span></div>
+            <div class="card"><h3>Anjiali</h3><p class="role">Role: Cyber Intelligence Analyst</p><span class="badge">Threat Intel</span></div>
+            <div class="card"><h3>Anshita</h3><p class="role">Role: Endpoint Security Specialist</p><span class="badge">EDR</span></div>
+            <div class="card"><h3>Arjun</h3><p class="role">Role: Linux Security Engineer</p><span class="badge">Linux</span></div>
+            <div class="card"><h3>Ashinsh</h3><p class="role">Role: DevSecOps Engineer</p><span class="badge">DevSecOps</span></div>
+            <div class="card"><h3>Bharath</h3><p class="role">Role: Network Defender</p><span class="badge">Blue Team</span></div>
+            <div class="card"><h3>Faiz</h3><p class="role">Role: Home Lab & Server Security Engineer</p><span class="badge">Infrastructure Security</span></div>
+            <div class="card"><h3>Shashank</h3><p class="role">Role: Cloud IAM Engineer</p><span class="badge">IAM</span></div>
+            <div class="card"><h3>Surya</h3><p class="role">Role: Wireless Security Analyst</p><span class="badge">WiFi Security</span></div>
+            <div class="card"><h3>Tushar</h3><p class="role">Role: Web Security Tester</p><span class="badge">Web Pentest</span></div>
+            <div class="card"><h3>Vivek</h3><p class="role">Role: Security Researcher</p><span class="badge">Research</span></div>
+            <div class="card"><h3>Yamini</h3><p class="role">Role: Governance Risk & Compliance Analyst</p><span class="badge">GRC</span></div>
+
         </div>
     </div>
+
+    <div id="teams" class="tab-content">
+        <div class="grid">
+            <div class="card"><h3>Red Team</h3><p class="role">Offensive security, exploitation and ethical hacking.</p></div>
+            <div class="card"><h3>Blue Team</h3><p class="role">Defense, monitoring and incident response.</p></div>
+            <div class="card"><h3>Cloud Security</h3><p class="role">Securing AWS, Azure and hybrid systems.</p></div>
+            <div class="card"><h3>DFIR</h3><p class="role">Digital forensics and incident response operations.</p></div>
+            <div class="card"><h3>IAM</h3><p class="role">Identity and access management systems.</p></div>
+            <div class="card"><h3>Threat Intelligence</h3><p class="role">Tracking adversaries and cyber threats.</p></div>
+        </div>
+    </div>
+
+    <div id="about" class="tab-content">
+        <div class="card">
+            <h3>About the Batch</h3>
+            <p class="role">
+                The 23rd March CSP Batch is a group of aspiring cyber security professionals
+                learning domains such as ethical hacking, SOC operations, cloud security,
+                digital forensics, IAM and infrastructure defense.
+            </p>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    Made for the 23rd March CSP Batch
+</footer>
+
+<script>
+    function showTab(tabId) {
+        const tabs = document.querySelectorAll('.tab-content');
+        const buttons = document.querySelectorAll('.tab-btn');
+
+        tabs.forEach(tab => tab.classList.remove('active'));
+        buttons.forEach(btn => btn.classList.remove('active'));
+
+        document.getElementById(tabId).classList.add('active');
+        event.target.classList.add('active');
+    }
+</script>
 
 </body>
 </html>
